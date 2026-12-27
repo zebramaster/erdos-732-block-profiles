@@ -1,0 +1,14 @@
+/.lake/
+/lake-manifest.json
+__pycache__/
+*.pyc
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ir.sig
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz
+/Lean/.lake/

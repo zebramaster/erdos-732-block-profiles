@@ -1,0 +1,260 @@
+e8898ebc61362278442d66b904c28f113317aa441617e3a96dcca0e89a49271d Analytic.lean
+c21fe7161b43f7f9216e6b23afb2aaa69d2b831cc88d4c8f7ecf26cb578ec696 Base.lean
+51bf63f8000280290d31146966e2f45a7c514d913d439a0d8e31dd1eb465b545 Budget.lean
+e8f184d8ee98609cd9d8eb6d5dc919093aa6015d33e6598f12ab3b55c35bb341 Corollary.lean
+a400815e283ef8044bc985324cc49685cff38b762388f0d8a6b20cafc04e853b CountGrid.lean
+cfac9b3e6d9c8c44cb3d8bfedf08b950dc00d8d935b5e69f8615ced8a3c3d367 Cover.lean
+ad0d350d3350e2155a1d4af981aca250e270fd69d133384e61d3d6a823539e6b EmbedGrid.lean
+760619787a774df5da3be2adb9d20a3dcec0de5ca66843da9140841c1e7dd959 Encode.lean
+c37a718ff24778dfa4a0fac19d5472280b658e211a7cb419aee1e520a349e7de Entropy.lean
+972bb1741aa1a923651cb78ded8c28837b47342f315a022ebb0ea37122fd584e FinalAudit.lean
+fb915f733c86129c87c98ea5949f4f65b88c75c7e1aa61b179eb7b798dd061a2 General.lean
+a38f2d4115254fad338bb24deeed1b924f47fb0f64b4b89e8faf017868e0ab6a Grid.lean
+f53255e1919acb5867f291b5467203dc1246da29ab32b546ca48f68641f3ab94 Near.lean
+a45f7668aea3cfb32263f6b1355e7334a384dcd56041d1ce31cf0caac1f8a2a0 Prescribe.lean
+3467689e6b6ccac84c788be70ca7dd0cc747033d44b9f89721c7822801a9cc40 PrimeInput.lean
+98c51852debd4e123892b7629c508b9b7b675412ee2ef90855abeb78c6dd3006 PrimeNumberTheoremAnd/Auxiliary.lean
+1865d0608b2730087810d9473e61048d66787869798a8f7d99855ee9f874fcc2 PrimeNumberTheoremAnd/EulerMaclaurin.lean
+b9364ed1ab1d3fa4fd1e6d4c7942aaa31734ec1a949281cafa82dfbf91754208 PrimeNumberTheoremAnd/Fourier.lean
+94a033303a504c30b2088b16f048e90b43f23ff2d23278bc051c07d8e0e71a98 PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean
+0fef056a746dbe5a70cb38750f2eaedc319a113702fd981b3ed1c1f7ca78deb3 PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
+9b85a5619e0f5c16c3cf8554dd10c6acd89237deb694b33c0b56d9081e225f34 PrimeNumberTheoremAnd/MediumPNT.lean
+6a7460244ea7d2bf1c49ab2d0ba4d2cab4f6aa7875e92bac263a38e58d508011 PrimeNumberTheoremAnd/MellinCalculus.lean
+29eaba45ca412b34cd3f07fe07f34faced8e8addde138cd88736968a62bf1a89 PrimeNumberTheoremAnd/Rectangle.lean
+9cd17be5bdd4b51e06ff6383ca810315c7d777948d11ec9cb34f79d7b247fc12 PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean
+f1aa510837141f2601c56c57cba0fbe881c1485361a5e9a730bcd11b445f1dda PrimeNumberTheoremAnd/SmoothExistence.lean
+3e90ee5760a3e95525a94619076cd0efff88bc8f451de13371193784b6e91ff5 PrimeNumberTheoremAnd/Sobolev.lean
+a3c6e7ba31ca76b05b3d5a652d252d8ce1e5da076decc314da2ab48dbce0dd60 PrimeNumberTheoremAnd/StrongPNT.lean
+b18bc81baf0c493aed854bc8d3acab46905d7cd4d58df759c159c18aab1178b6 PrimeNumberTheoremAnd/ZetaBounds.lean
+2075b09a86c43d76965e0697b7062947deab615b189b0e12d88cc2390c15b38a PrimeNumberTheoremAnd/ZetaConj.lean
+894b3bb683cff4207fc47e80ece5bbdab99b65e4c7687a59a717a501b0211574 Rates.lean
+6ed255514956d38527a4ad7bd532d4298a4b4fcc356ad64d08bcc033bc97072e SeparateDef.lean
+8decd621bbb7e0223ebf760571b9994a5cb023ea9faffc021c37a5d50fdbbf4d Separation.lean
+ca84d4bdbdb2c9065e00034d383d71962ec8479471f829d89fe5f2b1b21108e3 Switch.lean
+ba10340625aacaef0be8707b14587cc3c425c3a7b1059cce9cd3ba19f965fc61 Tiles.lean
+29d4ad8552431f7bdf9e4c2a6a09d3efdbf0107e22e3b18d757396a9f2ccdff7 Upper.lean
+9dd9d6b23e9c569c8490035dd7a4e88e6579dc86a5b7472394d946853360dcf8 Replay.lean
+FinalAudit import closure: 35 local modules including 14 PNT+ modules
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Rebuilding 35 local modules with -t0 and 2 workers
+PASS PrimeNumberTheoremAnd.Auxiliary
+PASS PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support
+PASS Base
+PASS PrimeNumberTheoremAnd.EulerMaclaurin
+PASS PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Basic
+PASS PrimeNumberTheoremAnd.Sobolev
+PASS PrimeNumberTheoremAnd.Rectangle
+PASS PrimeNumberTheoremAnd.ZetaConj
+PASS PrimeNumberTheoremAnd.SmoothExistence
+PrimeNumberTheoremAnd\MellinCalculus.lean:1283:40: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\MellinCalculus.lean:1283:40: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+PASS PrimeNumberTheoremAnd.MellinCalculus
+PASS Cover
+PASS Prescribe
+PASS PrimeInput
+PASS Analytic
+PASS Budget
+PASS Entropy
+PASS PrimeNumberTheoremAnd.Fourier
+PASS PrimeNumberTheoremAnd.ResidueCalcOnRectangles
+PASS SeparateDef
+PASS Switch
+PASS Encode
+PASS Grid
+PASS Separation
+PrimeNumberTheoremAnd\ZetaBounds.lean:1077:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1170:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1319:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1333:32: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1339:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1349:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1353:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1369:54: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1401:22: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1413:15: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1413:59: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:1429:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2189:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2191:45: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2194:28: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2198:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2282:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2288:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:2506:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:3499:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\ZetaBounds.lean:3555:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+PASS PrimeNumberTheoremAnd.ZetaBounds
+'E732.upper_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Upper
+'E732.grid_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS CountGrid
+PASS EmbedGrid
+PASS Tiles
+PASS Rates
+PrimeNumberTheoremAnd\MediumPNT.lean:215:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\MediumPNT.lean:1683:14: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\MediumPNT.lean:1689:32: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\MediumPNT.lean:1690:12: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\MediumPNT.lean:3510:6: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS PrimeNumberTheoremAnd.MediumPNT
+PrimeNumberTheoremAnd\StrongPNT.lean:83:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:359:9: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:631:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:674:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:721:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:820:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1107:27: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1398:64: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1598:8: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1618:14: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1623:14: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1778:85: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1794:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1798:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1870:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1959:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1970:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1996:26: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:1998:26: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2012:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2461:85: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2485:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2489:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2525:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2643:43: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2682:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2687:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2695:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+PrimeNumberTheoremAnd\StrongPNT.lean:2703:47: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+PASS PrimeNumberTheoremAnd.StrongPNT
+'E732.near_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E732.dusart_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E732.above_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS Near
+'E732.fixed_k_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E732.fixed_k_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS General
+PASS Corollary
+StrongPNT : ∃ c > 0, (ChebyshevPsi - id) =O[Filter.atTop] fun x => x * Real.exp (-c * Real.log x ^ (1 / 2))
+'StrongPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.dusart_eventually : ∀ᶠ (x : ℝ) in Filter.atTop, ∃ p, Nat.Prime p ∧ x < ↑p ∧ ↑p ≤ x + x / (25 * Real.log x ^ 2)
+'E732.dusart_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.near_primes : E732.NearPrimes
+'E732.near_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.above_primes :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ p, Nat.Prime p ∧ n < p ^ 2 ∧ ↑p ≤ 2 * √↑n ∧ (↑p - √↑n) * Real.log √↑n ≤ √↑n
+'E732.above_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.good_sizes {k : ℕ} (hk : 2 ≤ k) : ∃ L M, E732.GoodSizes k L M
+'E732.good_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.separated_exists (M : ℕ) : ∃ D, 0 < D ∧ ∀ (p : ℕ), Nat.Prime p → D ≤ p → ∃ A, p ≤ D * A.card ∧ E732.Separated M A
+'E732.separated_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.grid_exists {p n L : ℕ} [Fact (Nat.Prime p)] (hl : 2 ≤ L) (hn : n < p ^ 2) (hL : L + 1 ≤ n / p) (hp : 2 * L ≤ p) :
+  Nonempty (E732.Grid n p (n / p - 1) L)
+'E732.grid_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.Grid.ready_of_separated {n p m L M k : ℕ} [Fact (Nat.Prime p)] (G : E732.Grid n p m L) {A : Finset (ZMod p)}
+  (hs : E732.GoodSizes k L M) (ha : E732.Separated M A) : G.Ready A k M
+'E732.Grid.ready_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.grid_count {n p m L k M : ℕ} [Fact (Nat.Prime p)] {A : Finset (ZMod p)} (G : E732.Grid n p m L) (hk : 2 ≤ k)
+  (hm : k ≤ M) (ready : G.Ready A k M) : (A.card + 1) ^ (m - M) ≤ (E732.minProfiles n k).card
+'E732.grid_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.upper {n q : ℕ} (hq : 0 < q) (hn : n ≤ q ^ 2) :
+  ↑(Hypergraph.blockSizeProfiles n).card ≤ Real.exp (↑q * Real.log ↑q + 10 * ↑q)
+'E732.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.finite_grid {k L M D n p : ℕ} (hs : E732.GoodSizes k L M)
+  (sep : ∀ (p : ℕ), Nat.Prime p → D ≤ p → ∃ A, p ≤ D * A.card ∧ E732.Separated M A) (hp : Nat.Prime p) (hn : n < p ^ 2)
+  (hd : D ≤ p) (hL : L + 1 ≤ n / p) (hl : 2 * L ≤ p) :
+  ∃ a, p ≤ D * a ∧ (a + 1) ^ (n / p - 1 - M) ≤ (E732.minProfiles n k).card
+'E732.finite_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.fixed_k_bounds {k : ℕ} (hk : 2 ≤ k) :
+  ∃ C,
+    0 < C ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        0 < (E732.minProfiles n k).card ∧
+          √↑n * Real.log √↑n - C * √↑n ≤ Real.log ↑(E732.minProfiles n k).card ∧
+            Real.log ↑(E732.minProfiles n k).card ≤ √↑n * Real.log √↑n + 23 * √↑n
+'E732.fixed_k_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.fixed_k_limit {k : ℕ} (hk : 2 ≤ k) :
+  Filter.Tendsto (fun n => Real.log ↑(E732.minProfiles n k).card / (√↑n * Real.log ↑n)) Filter.atTop (nhds (1 / 2))
+'E732.fixed_k_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.cpr {c : ℝ} (hc : c < 1 / 2) (k : ℕ) :
+  2 ≤ k → ∀ᶠ (n : ℕ) in Filter.atTop, Real.exp (c * √↑n * Real.log ↑n) ≤ ↑(E732.minProfiles n k).card
+'E732.cpr' depends on axioms: [propext, Classical.choice, Quot.sound]
+E732.upper_fixed {c : ℝ} (hc : 1 / 2 < c) (k : ℕ) (hk : 2 ≤ k) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ↑(E732.minProfiles n k).card < Real.exp (c * √↑n * Real.log ↑n)
+'E732.upper_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+def E732.minProfiles : ℕ → ℕ → Finset (List ℕ) :=
+fun n k => {L ∈ Hypergraph.blockSizeProfiles n | ∀ i ∈ L, k ≤ i}
+def Hypergraph.blockSizeProfiles : ℕ → Finset (List ℕ) :=
+fun n =>
+  Finset.image Finset.blockSizeProfile (Finset.filter Finset.IsPairwiseBalancedDesign Finset.univ.powerset.powerset)
+def Finset.IsPairwiseBalancedDesign : {V : Type} → Finset (Finset V) → Prop :=
+fun {V} H => (∀ e ∈ H, 2 ≤ e.card) ∧ ∀ (S : Finset V), S.card = 2 → ∃! e, e ∈ H ∧ S ⊆ e
+def Finset.blockSizeProfile : {V : Type} → Finset (Finset V) → List ℕ :=
+fun {V} H => (Multiset.map Finset.card H.val).sort fun x1 x2 => x1 ≤ x2
+def E732.Grid.Ready : {n p m L : ℕ} → E732.Grid n p m L → Finset (ZMod p) → ℕ → ℕ → Prop :=
+fun {n p m L} G A k M =>
+  ∀ (bad : Finset (Fin n) → Prop),
+    (∀ (S : Finset (Fin n)), S.card = 2 → bad S → G.OnSlope A S) → ∃ H, E732.Covers Finset.univ k M bad H
+def E732.GoodSizes : ℕ → ℕ → ℕ → Prop :=
+fun k L M =>
+  2 ≤ k ∧
+    k ≤ L ∧
+      L ≤ M ∧
+        (∀ {V : Type} (X : Finset V), L ≤ X.card → ∃ H, E732.Covers X L M (fun x => False) H) ∧
+          ∀ {V : Type} (X : Finset V),
+            L ≤ X.card + 2 →
+              X.card ≤ M →
+                ∀ (bad : Finset V → Prop),
+                  (∀ (S T : Finset V), S ⊆ X → S.card = 2 → bad S → T ⊆ X → T.card = 2 → bad T → S = T) →
+                    ∃ H, E732.Covers X k M bad H
+
+PASS FinalAudit
+PASS axiom audit 23 #print axioms reports
+Read Analytic: 15 declarations
+Read Base: 3 declarations
+Read Budget: 7 declarations
+Read Corollary: 2 declarations
+Read CountGrid: 45 declarations
+Read Cover: 2 declarations
+Read EmbedGrid: 10 declarations
+Read Encode: 13 declarations
+Read Entropy: 2 declarations
+Read FinalAudit: 0 declarations
+Read General: 10 declarations
+Read Grid: 29 declarations
+Read Near: 15 declarations
+Read Prescribe: 2 declarations
+Read PrimeInput: 2 declarations
+Read PrimeNumberTheoremAnd.Auxiliary: 12 declarations
+Read PrimeNumberTheoremAnd.EulerMaclaurin: 12 declarations
+Read PrimeNumberTheoremAnd.Fourier: 44 declarations
+Read PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support: 2 declarations
+Read PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Basic: 1 declarations
+Read PrimeNumberTheoremAnd.MediumPNT: 239 declarations
+Read PrimeNumberTheoremAnd.MellinCalculus: 185 declarations
+Read PrimeNumberTheoremAnd.Rectangle: 59 declarations
+Read PrimeNumberTheoremAnd.ResidueCalcOnRectangles: 163 declarations
+Read PrimeNumberTheoremAnd.SmoothExistence: 34 declarations
+Read PrimeNumberTheoremAnd.Sobolev: 142 declarations
+Read PrimeNumberTheoremAnd.StrongPNT: 333 declarations
+Read PrimeNumberTheoremAnd.ZetaBounds: 443 declarations
+Read PrimeNumberTheoremAnd.ZetaConj: 6 declarations
+Read Rates: 5 declarations
+Read SeparateDef: 1 declarations
+Read Separation: 20 declarations
+Read Switch: 25 declarations
+Read Tiles: 30 declarations
+Read Upper: 5 declarations
+PASS transitive axiom audit of 1643 local theorems (67065 reachable declarations): [Quot.sound, Classical.choice, propext]
+PASS combined kernel replay of 1918 declarations over Mathlib and Batteries.Tactic.Lemma
+
+PASS clean build 35 modules

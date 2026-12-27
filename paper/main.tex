@@ -1,0 +1,369 @@
+% Compile with tectonic main.tex or run pdflatex twice.
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm,lmodern}
+\usepackage[a4paper,textwidth=157mm,textheight=238mm,top=28mm,
+            headheight=15pt,headsep=14pt,footskip=13mm]{geometry}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Counting profiles of pairwise balanced designs with a fixed minimum block size},
+ pdfsubject={Erdos problem 732 and a question of Colbourn, Phelps and Rodl},pdfauthor={Minhyuk Park}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\Erdos}{Erd\H{o}s}
+\newcommand{\CPR}{Colbourn, Phelps and R\"odl}
+\newcommand{\ff}{\mathbb F}
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\small\itshape Counting profiles of pairwise balanced designs\hfil
+ \normalfont\small\thepage}%
+ \let\@evenhead\@oddhead
+ \def\@oddfoot{}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{paper}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.065}
+\raggedbottom
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\small PREPRINT\quad $\cdot$\quad v0.2.0\quad $\cdot$\quad 27 December 2026}\\[10pt]
+{\LARGE\bfseries Counting profiles of pairwise balanced designs\\[4pt]
+with a fixed minimum block size\par}
+\vspace{8pt}
+{\large Minhyuk Park\par}
+\end{center}
+\begin{abstract}
+\normalsize
+A profile records all block sizes with multiplicity. For each fixed integer
+$k\ge2$, the number $B_k(n)$ of profiles on $n$ points with minimum block
+size at least $k$ satisfies
+$\log B_k(n)=\tfrac12\sqrt n\log n+O_k(\sqrt n)$.
+This answers a question of \CPR{} about the dependence on $k$.
+The upper bound uses an incidence estimate for blocks larger than $\sqrt n$. For the lower bound we prescribe
+multiplicities on a sparse family of affine lines. A cubic change of
+coordinates reduces completion to partitioning a clique with at most
+one missing edge. The result is verified in Lean 4.
+\end{abstract}
+
+\section{The counting question}
+
+A \emph{pairwise balanced design} on $[n]$ is a family of subsets, called
+blocks, each of size at least two, such that every unordered pair of distinct
+points lies in exactly one block. The single block $[n]$ is allowed for $n\ge2$.
+Sorting the sizes, repetitions included, gives the \emph{profile}. Write
+$B_k(n)$ for the number of distinct profiles whose entries are all at least
+$k$. All logarithms are natural.
+
+The counting part of \Erdos{} problem 732 \cite{EP} asks for a lower bound
+of the form $\exp(c\sqrt n\log n)$ for $B_2(n)$. \CPR{}
+\cite[Theorem 3.3]{CPR} proved the order of growth of the logarithm
+and obtained a positive lower coefficient $c_k$ for every fixed $k$.
+In the remark following that theorem they asked whether $c_k$ must
+tend to zero. Alon's projective-plane construction
+\cite[Theorem 4.5]{Alon} gives the coefficient $1/2$ on the lower side
+for $k=2$. We address the matching upper bound and the restriction on
+the minimum block size.
+
+\begin{theorem}\label{main}
+For each fixed integer $k\ge2$,
+\[
+  \log B_k(n)=\tfrac12\sqrt n\log n+O_k(\sqrt n)
+  \qquad(n\longrightarrow\infty).
+\]
+In particular, every $c<1/2$ works in the lower bound for every fixed $k$,
+with a threshold that may depend on $k$ and $c$. No $c>1/2$ works.
+\end{theorem}
+
+The order of quantifiers matters. For example, if $k=n$ there is only one
+profile. The theorem concerns counting and leaves the recognition part of
+problem 732 separate.
+
+\paragraph{Construction.}
+Reserve a positive fraction of the slopes in a finite affine plane. We cut
+large blocks from lines of these slopes, then partition the pairs into
+smaller cliques. Each clique contains at most one pair already used by a
+large block, so it can be completed locally.
+
+\paragraph{Methodology.}
+Minhyuk Park directed this project. \mbox{OpenAI} Codex (GPT-6) developed the
+proof, including the grid construction, wrote the new Lean code, drafted
+the manuscript and assisted with the literature search. This preprint
+has not been peer reviewed. The source and audit log are available at
+\href{https://github.com/zebramaster/erdos-732-block-profiles/releases/tag/v0.2.0}{\texttt{github.com/zebramaster/erdos-732-block-profiles}} (v0.2.0).
+\newpage
+\section{A finite upper bound}
+
+\begin{prop}\label{upper}
+For integers $q\ge1$ and $n\le q^2$ one has
+$B_2(n)\le \exp(q\log q+10q)$.
+\end{prop}
+
+\begin{proof}
+Let $a_r$ be the multiplicity of size $r$, extended by zeros outside
+$2\le r\le n$. Every profile satisfies
+\begin{equation}\label{budget}
+ \sum_r r^2a_r\le 2n^2,\qquad \sum_{r>q}(r-q)a_r\le n.
+\end{equation}
+The first follows from $\sum r(r-1)a_r=n(n-1)$. For the second,
+let $m$ count the blocks larger than $q$, let $d_v$ be their incidence
+counts at $v$, and put $X=\sum_v d_v$. Two distinct blocks meet at most
+once. The standard double count and Cauchy--Schwarz give
+\[
+ \sum_v d_v(d_v-1)\le m(m-1),\qquad X^2\le n(X+m^2).
+\]
+If $X>n+mq$, then $X(X-n)>m^2q^2\ge nm^2$, a contradiction.
+Thus $X-mq\le n$, as required.
+
+Give size $r$ weight $w_r=r^2/q^3$ for $1\le r\le q$, and
+$w_{q+j}=j/q$ for $j\ge1$. By \eqref{budget}, $\sum_r w_ra_r\le3q$.
+Sum $\exp(3q-\sum_r w_ra_r)$ over all nonnegative integer vectors
+indexed by $1,\ldots,q+n$. Each profile contributes at least one. Factoring
+the geometric series and writing $L(t)=-\log(1-e^{-t})$ gives
+\begin{equation}\label{product}
+ \log B_2(n)\le3q+\sum_{r=1}^q L(r^2/q^3)+\sum_{j=1}^n L(j/q).
+\end{equation}
+For $0<t\le1$, $e^t\ge1+t$ gives $L(t)\le\log(2/t)$. The inequality
+$\log(m!)\ge m\log m-m$ follows by retaining the $m$th term of $e^m$.
+Consequently the first sum is at most
+\[
+ q\log 2+3q\log q-2\log(q!)\le q\log q+3q.
+\]
+For the second sum put $g(j)=\log((j+2q)/j)$. The inequality
+$e^{j/q}\ge(1+j/(2q))^2$ yields
+\[
+ L(j/q)\le\log\frac{(j+2q)^2}{j(j+4q)}=g(j)-g(j+2q).
+\]
+Summing and dropping a nonpositive tail gives
+$\sum_{j=1}^n L(j/q)\le\sum_{j=1}^{2q}g(j)
+\le2q\log(4q)-\log((2q)!)\le4q$.
+Substitution in \eqref{product} proves the proposition.
+\end{proof}
+
+Taking $q=\lceil\sqrt n\rceil$ proves the upper estimate in
+Theorem~\ref{main} for all $k$, since $B_k(n)\le B_2(n)$.
+
+
+\paragraph{Why the coefficient is one half.}
+The first product in \eqref{product} contributes at most $q\log q+O(q)$.
+The incidence estimate makes the entire second product cost only $O(q)$
+on the logarithmic scale. This distinction lets us place the cutoff at
+$\sqrt n$ itself. More explicitly, the formal proof uses
+$q=\lfloor\sqrt n\rfloor+1$ and obtains, for $n\ge1$,
+\[
+ \log B_2(n)\le\tfrac12\sqrt n\log n+23\sqrt n .
+\]
+Indeed $(x+1)\log(x+1)\le(x+1)(\log x+1)$ for $x\ge1$,
+and $\log x\le x-1$.
+\newpage
+\section{Filling all pairs except one}
+
+A partition into cliques means an edge partition. A missing edge will
+represent a pair already used by a prescribed block. The next two steps
+give constants independent of the order of the final design.
+
+\begin{lemma}\label{local}
+Let $a\ge2$ and $T(a)=(4a+3)4a+2$. For every $N\ge T(a)$,
+the edges of $K_N$, with either zero or one specified edge deleted,
+can be partitioned into cliques of sizes at least $a$ and strictly less
+than $N$.
+\end{lemma}
+
+\begin{proof}
+Set $b=\lfloor(N-2)/(4a)\rfloor$. Bertrand's postulate gives a prime
+$r$ with $b<r\le2b$. We have
+\[
+ 2ar+2\le N,\qquad N\le r(r-1),\qquad a<r<N .
+\]
+For the middle inequality use $N-2<4ar$ and $r>4a+3$.
+
+Place the two ends of the deleted edge, if present, in the column
+$x=0$ of $\ff_r^2$. Place no other point in that column. Outside it
+select $a$ complete columns and the portions of $a$ horizontal rows
+outside $x=0$. At most $2ar+2$ points have now been used. Choose any
+additional points outside the reserved column until there are $N$.
+The inequalities above ensure this is possible.
+
+Take the intersections with all affine lines except the reserved column.
+Every nonvertical line meets the $a$ complete columns. Every other
+vertical line meets the $a$ chosen rows. Thus all intersections have
+size between $a$ and $r$. The unique line through a pair accounts for
+exactly the edges required.
+\end{proof}
+
+\begin{lemma}\label{bounds}
+Fix $k\ge2$ and put $L=T(k)+2$ and $M=T(L)$.
+\begin{enumerate}
+\item Every complete graph of order at least $L$ admits a partition
+into cliques of sizes in $[L,M]$.
+\item For $L-2\le N\le M$, the graph $K_N$ with at most one specified
+edge deleted admits a partition into cliques of sizes in $[k,M]$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For the first assertion, keep the graph as one clique if its order is
+at most $M$. Otherwise apply Lemma~\ref{local} with $a=L$ and recurse
+on each smaller clique. The second assertion is Lemma~\ref{local}
+with $a=k$.
+\end{proof}
+The two spare points in $L=T(k)+2$ will allow two partially filled rows.
+\newpage
+\section{Separating the reserved slopes}
+
+Continue with $L,M$ from Lemma~\ref{bounds}. Fix
+$D=8M^4+2$. For a prime $p\ge D$ put $h=\lfloor p/D\rfloor$ and
+\[
+   A=\{0,1,\ldots,h\}\subset\ff_p .
+\]
+Then $p\le D|A|$ and $|A-A|\le2h+1\le4h$. A pair of points in
+different rows $i,j$ of $\ff_p^2$ is called reserved if the slope of its
+joining line lies in $A$. Here a row is the set of points having a
+fixed first coordinate.
+
+\begin{lemma}\label{separate}
+For every $X\subseteq\ff_p$ with $|X|\le M$ there is a function
+$f_X:\ff_p\to\ff_p$ such that for all $s,b\in\ff_p$ the set
+\begin{equation}\label{tile}
+ \{(i,si+b+f_X(i)):i\in X\}
+\end{equation}
+contains at most one reserved pair.
+\end{lemma}
+
+\begin{proof}
+For $t\in\ff_p$ try $f_t(i)=ti^2+t^2 i^3$. For $i\ne j$ put
+\[
+ d_t(i,j)=\frac{f_t(i)-f_t(j)}{i-j}
+          =t(i+j)+t^2\bigl((i+j)^2-ij\bigr).
+\]
+The two coefficients determine $i+j$ and $ij$, hence the unordered
+pair $\{i,j\}$. For two different unordered pairs from $X$ and any
+$w\in A-A$, the equation
+\[
+   d_t(i,j)-d_t(u,v)=w
+\]
+therefore excludes at most two values of $t$. Even counting ordered
+quadruples, at most $2M^4|A-A|\le8M^4h<Dh\le p$ values are excluded.
+Choose one remaining $t$ and use $f_X=f_t$.
+
+The slope between the points at $i$ and $j$ in \eqref{tile} equals
+$s+d_t(i,j)$. Two reserved pairs would have a slope difference in
+$A-A$, contrary to the choice of $t$.
+\end{proof}
+
+\paragraph{Partition across rows.}
+For a fixed $X$, the sets in \eqref{tile} partition the pairs between
+distinct rows of $X$. Indeed, for $(i,y),(j,z)$ with $i\ne j$, the
+parameters are forced and exist, since
+\[
+ s=\frac{y-z-f_X(i)+f_X(j)}{i-j},
+ \qquad b=y-si-f_X(i).
+\]
+This remains true on intersecting every such set with any subset of
+the grid. The same family $A$ works for every row set $X$, even though
+each $X$ is free to use a different shift.
+\newpage
+\section{Prescribing multiplicities on a grid}
+
+\begin{prop}\label{prescribe}
+Let $k,L,M,D$ be as above. Suppose $p\ge D$ is prime, $n<p^2$,
+$p\ge2L$ and $m=\lfloor n/p\rfloor-1\ge L$. Then
+\[
+     B_k(n)\ \ge\ (|A|+1)^{m-M}\qquad (m\ge M).
+\]
+Every multiplicity from $0$ to $|A|$ can be prescribed independently
+at each size $M+1,\ldots,m$.
+\end{prop}
+
+\begin{proof}
+Take $m$ full rows of $\ff_p^2$ and two further rows. Split the
+remaining $p+(n\bmod p)$ points as evenly as possible between these
+two rows. There are at most $p$ rows in use, and each contains at
+least $L$ points and at most $p$.
+
+For every size $r$ under consideration choose a distinct intercept $b_r$.
+To prescribe multiplicity $a_r$, choose $a_r$ slopes $a$ from $A$ and
+on each line $y=ax+b_r$ retain any $r$ points in full rows as one block.
+Since each line is used at most once, a pair belongs to at most one of
+these blocks. Mark precisely the pairs already covered. They are all
+reserved.
+
+Apply Lemma~\ref{bounds}(1) to the set of row labels to get a design
+with sizes $L$ through $M$. For each of its blocks $X$, form all sets
+in \eqref{tile}, using Lemma~\ref{separate}, and intersect them with
+our $n$ points. Each set loses at most two points, so its new size lies
+between $L-2$ and $M$. Each contains at most one marked pair. Apply
+Lemma~\ref{bounds}(2) in it, omitting the marked edge if present.
+
+Every pair between rows lies in a unique such set, first by uniqueness
+of the row block and then by uniqueness of $s,b$. No same-row pair
+has yet been used. Within each row apply Lemma~\ref{bounds}(1) separately.
+This completes a pairwise balanced design. All completing blocks have
+size at most $M$, so the profile determines every $a_r$.
+\end{proof}
+
+\paragraph{What the completion requires.}
+The geometry fixes the set of reserved pairs before the multiplicities
+are chosen. In fact the construction partitions the complement of
+\emph{any} subset of the reserved pairs into cliques of orders
+$k$ through $M$. Thus the only graphs we need to decompose locally are complete
+graphs and complete graphs with one edge removed. The formal statement of this property is
+\texttt{E732.Grid.ready\_of\_separated}.
+\newpage
+\section{Choosing the prime and finishing the proof}
+
+We need the following short interval only for sufficiently large $x$.
+There exists a prime $p$ with
+\begin{equation}\label{prime}
+   x<p\le x+\frac{x}{25\log^2 x}.
+\end{equation}
+For clarity, the classical prime number theorem with error term, in the
+form formalized in \cite{PNT}, gives
+$\psi(x)=x+O(x\exp(-c\sqrt{\log x}))$ for some $c>0$.
+Here $\psi$ sums $\log p$ over prime powers $p^a\le x$, $a\ge1$,
+and $\theta$ sums it over primes alone. Since
+$\psi(x)-\theta(x)=O(\sqrt x)$, we have
+$|\theta(x)-x|\le x/(100\log^2 x)$ for all sufficiently large $x$.
+For $y=x+x/(25\log^2 x)\le2x$ the same estimate at $y$ gives
+\[
+ \theta(y)-\theta(x)\ge y-x-\frac{3x}{100\log^2 x}>0.
+\]
+This proves \eqref{prime} without specifying the threshold.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Put $x=\sqrt n$ and choose $p$ by \eqref{prime}. Then $p\le 2x$ and
+$(p-x)\log x\le x$ for large $x$. For $m=\lfloor n/p\rfloor-1$,
+\[
+    x\ge m\ge x^2/p-2\ge 2x-p-2.
+\]
+In particular $m$ tends to infinity and $(x-m)\log x\le 3x$.
+Proposition~\ref{prescribe} applies for all sufficiently large $n$.
+Using $D|A|\ge p>x$ and $\log x\le x$, we obtain
+\begin{align*}
+ \log B_k(n)&\ge (m-M)(\log x-\log D)\\
+             &\ge x\log x-(M+3+\log D)x .
+\end{align*}
+Combine this with Proposition~\ref{upper} and $x\log x=\tfrac12\sqrt n\log n$.
+\end{proof}
+
+\paragraph{Formal verification.}
+In Lean 4, \texttt{E732.fixed\_k\_bounds} proves the two estimates.
+Assuming only $k\ge2$, \texttt{E732.fixed\_k\_limit} proves
+convergence of $\log B_k(n)/(\sqrt n\log n)$ to $1/2$.
+The declaration \texttt{E732.cpr} chooses the lower coefficient before $k$.
+The source uses the profile definitions of \cite{FC} and the analytic
+estimate from \cite{PNT}.
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{Alon} N. Alon, \href{https://web.math.princeton.edu/~nalon/PDFS/sum280.pdf}{\emph{Problems and results in extremal combinatorics V}}, \S4, Theorem 4.5.
+\bibitem{CPR} C. J. Colbourn, K. T. Phelps and V. R\"odl,
+\href{https://doi.org/10.4153/CMB-1984-057-0}{\emph{Block sizes in pairwise balanced designs}},
+Canad. Math. Bull. \textbf{27} (1984), 375--380. See p.~378.
+\bibitem{EP} T. F. Bloom (ed.), \href{https://www.erdosproblems.com/732}{\emph{\Erdos{} Problems}, no.~732}. See also \cite[Problem 4.2]{Alon}.
+\bibitem{FC} The Formal Conjectures Authors, \href{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/732.lean}{\emph{Formal Conjectures}, problem 732}.
+\bibitem{PNT} A. Kontorovich, T. Tao and contributors,
+\href{https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/55270df807213fc3584523d09e0311d7dc073ff5}{\emph{Prime Number Theorem and More}},
+revision \texttt{55270df80}, theorem \texttt{StrongPNT}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,3 @@
+# Preserve the exact source bytes used for the Lean audit and SHA256SUMS.
+* -text
+*.pdf binary

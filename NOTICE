@@ -1,0 +1,30 @@
+This repository accompanies the preprint by Minhyuk Park.
+The author requests citation of the paper and version when using this work.
+No additional license is granted here for the original material in the paper
+or the new code. Rights in the third-party material remain governed by the
+licenses of its respective contributors, as detailed below.
+
+Third-party source acknowledgements
+
+Lean/Base.lean
+Copyright 2026 The Formal Conjectures Authors. Apache License 2.0.
+Definitions extracted from FormalConjecturesForMathlib/Combinatorics/Hypergraph/Finite.lean
+with imports replaced by Mathlib. See LICENSES/Apache-2.0.txt.
+https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Combinatorics/Hypergraph/Finite.lean
+
+Lean/PrimeNumberTheoremAnd/
+Prime Number Theorem and More, Alex Kontorovich, Terence Tao and contributors.
+Apache License 2.0. See LICENSES/Apache-2.0.txt and PNT-CITATION.cff.
+https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/55270df807213fc3584523d09e0311d7dc073ff5
+The 14 modules needed for StrongPNT are included. The local version removes
+blueprint metadata and the Architect dependency, turns blueprint documentation
+into comments and moves the StrongPNT axiom report to FinalAudit. In
+ResidueCalcOnRectangles.lean, a use of additive_combination was replaced
+with congrArg₂ and abel to avoid importing partial tactic helpers.
+
+Lean/Near.lean
+The exponential decay argument adapts part of PrimeGapsTheory/NumberTheory/PNT.lean.
+Copyright (c) 2026 Axiom Math. All rights reserved.
+Released under Apache 2.0 license as described in LICENSES/Apache-2.0.txt.
+Authors: Axiom Math
+https://github.com/AxiomMath/PrimeGapsLib/blob/main/PrimeGapsTheory/NumberTheory/PNT.lean

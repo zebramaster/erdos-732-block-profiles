@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and specify the release used for the Lean 4 proof."
+type: software
+authors:
+  - family-names: Park
+    given-names: Minhyuk
+title: "Counting profiles of pairwise balanced designs with a fixed minimum block size (Lean 4 formalization)"
+version: "0.2.0"
+date-released: 2026-12-27
+repository-code: "https://github.com/zebramaster/erdos-732-block-profiles"
+url: "https://github.com/zebramaster/erdos-732-block-profiles/releases/tag/v0.2.0"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Park
+      given-names: Minhyuk
+  title: "Counting profiles of pairwise balanced designs with a fixed minimum block size"
+  year: 2026
+  notes: "Preprint, version 0.2.0. Includes the Lean 4 proof."
+  url: "https://github.com/zebramaster/erdos-732-block-profiles/releases/tag/v0.2.0"
